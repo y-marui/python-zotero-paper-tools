@@ -1,3 +1,7 @@
+---
+description: paper-find・paper-note・paper-link の 3 つの CLI のモジュール構成、依存の向き、データフロー、設計判断を説明する
+---
+
 # Architecture
 
 ## Overview

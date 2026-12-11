@@ -1,3 +1,7 @@
+---
+description: 各コマンドの動作、終了コード、Vault の解決順、deck の形式、Zotero ローカル API の使い方、paper-link の添付ルールを定義する仕様書
+---
+
 # Specification
 
 使い方と設定の説明は [README.md](../README.md) を参照。ここでは動作の定義を記す。
