@@ -44,3 +44,14 @@ tests/
   unit/           - 各モジュール・CLI の単体テスト
   integration/    - （現状なし）
 ~~~
+
+## docs/
+
+~~~
+docs/
+  ai-project-rules.md  - 適用する憲章の原則・作業規約・レビュー観点（AI_CONTEXT.md から分離）
+  architecture.md      - モジュール構造・データフロー
+  file-map.md          - このファイル
+  specification.md     - コマンド仕様・終了コード・Zotero API の扱い
+  ui-design.md         - UI 設計（CLI のため該当なし）
+~~~
