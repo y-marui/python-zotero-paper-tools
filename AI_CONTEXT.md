@@ -1,3 +1,7 @@
+---
+description: python-zotero-paper-tools の AI 向け文脈。論文の議論を Obsidian の deck に保存し Zotero へリンクを添付する CLI の目的、技術スタック、適用する憲章、Zotero アクセス方針、個人設定の扱い、Issue と PR の運用、禁止事項をまとめる
+---
+
 # AI_CONTEXT.md
 
 > このファイルは Claude Code・GitHub Copilot など AI ツールが唯一参照するコンテキストファイルです。
