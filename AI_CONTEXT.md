@@ -19,7 +19,6 @@ AI はタスク開始時に以下の順で参照する:
 必要に応じて以下を参照する（順不同）:
 
 - `docs/architecture.md`（モジュール構造・データフロー）
-- `docs/file-map.md`（ファイルレベルの依存関係 ※古い場合は探索して更新する）
 - `docs/specification.md`（コマンド仕様・終了コード・Zotero API の扱い）
 - `docs/ui-design.md`（CLI のため UI 設計は該当なし）
 - `docs/ai-project-rules.md`（適用する憲章の原則・作業規約・レビュー観点）
